@@ -181,7 +181,7 @@ margin-right: 16px;
 .btn-pr02{
 
 
-border-radius: 4px;
+
 padding-top: 12px;
 padding-right: 16px;
 padding-bottom: 12px;
@@ -197,3 +197,69 @@ color: aliceblue;
 
 }
 
+/* notes */
+.item-ifno h3{
+    
+font-weight: 700;
+font-style: Bold;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+text-transform: capitalize;
+margin-top: 50px;
+
+}
+
+.notes-des{
+
+font-weight: 400;
+
+font-size: 16px;
+
+line-height: 20px;
+letter-spacing: 0%;
+text-align: center;
+color: rgba(98, 115, 130, 1);
+margin-top: 30px;
+
+
+}
+
+.notes-cards{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    border: 1px solid red;
+    width: 1150px;
+    height:300px ;
+    gap: 24px;
+    margin-top: 44px;
+    margin-bottom: 120px;
+  
+    margin-left: 20px;
+    
+
+
+
+    
+}
+
+.nate-card{
+    width: 322;
+height: 300;
+gap: 16px;
+opacity: 1;
+border-radius: 8px;
+padding: 24px;
+
+box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+text-align: center;
+
+}
+
+.logo{
+    width: 60;
+height: 60;
+
+
+}
